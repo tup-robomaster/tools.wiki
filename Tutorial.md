@@ -45,7 +45,7 @@ PO
 PB
 ```
 **Attention:We are now using editted SJTU-Format Dataset,which only holds 32 classes,if you want to use original SJTU-Format Dataset,Do write name of all 36 classes into the file!!!**
-# Step.4 Run this script
+## Step.4 Run this script
 ```bash
 python3 sjtu2coco-armor.py --root_dir /home/rangeronmars/Pictures/dataset/yolo --random_split
 ```
