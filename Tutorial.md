@@ -9,7 +9,7 @@ Move all of your images into `images` folder,and all of your txt annotations int
 ```bash
 gedit classes.txt
 ```
-Write all of your classes into it like this:
+Write all classes into it like this:
 ```
 BG
 B1
